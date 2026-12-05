@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:30:33.905832",
+  "updated": "2026-12-05T03:59:41.087238",
   "cycle": 0,
   "metrics": {
     "actual_pnl": {
@@ -1401,6 +1401,13 @@
     },
     {
       "at": "2026-12-04T11:30:33.905844",
+      "best_strategy": "pre_select_top20_best",
+      "win_rate": 63.2,
+      "avg_sa": 987,
+      "edge_vs_baseline": 905
+    },
+    {
+      "at": "2026-12-05T03:59:41.087253",
       "best_strategy": "pre_select_top20_best",
       "win_rate": 63.2,
       "avg_sa": 987,
